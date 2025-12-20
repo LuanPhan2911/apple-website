@@ -2,16 +2,11 @@
 
 @theme {
   --color-blue: #2997ff;
-  --color-gray: "#86868b";
-  --color-gray-100: "#94928d";
-  --color-gray-200: "#afafaf";
-  --color-gray-300: "#42424570";
-  --color-zinc: "#101010";
-}
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  --color-gray: #86868b;
+  --color-gray-100: #94928d;
+  --color-gray-200: #afafaf;
+  --color-gray-300: #42424570;
+  --color-zinc: #101010;
 }
 
 body {
@@ -28,7 +23,7 @@ canvas {
   touch-action: none;
 }
 
-.scrim-max-width {
+.screen-max-width {
   margin-inline-start: auto;
   margin-inline-end: auto;
   position: relative;

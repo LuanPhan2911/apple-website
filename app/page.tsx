@@ -1,3 +1,9 @@
+import { NavBar } from "./_components/navbar";
+
 export default function Home() {
-  return <div>Hello world</div>;
+  return (
+    <main className="bg-black">
+      <NavBar />
+    </main>
+  );
 }
