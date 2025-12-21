@@ -6,7 +6,7 @@ import Image from "next/image";
 
 export const NavBar = () => {
   return (
-    <header className="w-full py-5 sm:px-10 px-5">
+    <header className="w-full h-15 sm:px-10 px-5 flex items-center">
       <nav className="w-full screen-max-width flex items-center">
         <Image src={appleImg} alt="Apple" width={18} height={18} />
         <div className="flex flex-1 justify-center max-sm:hidden">
