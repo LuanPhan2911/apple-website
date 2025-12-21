@@ -35,7 +35,8 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts",
-    "utils/index.ts"
+    "utils/index.ts",
+    "app/_components/video-carousel.tsx"
   ],
   "exclude": [
     "node_modules"
